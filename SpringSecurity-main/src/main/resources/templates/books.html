@@ -1,0 +1,20 @@
+<th:block th:replace="fragments/header :: header"></th:block>
+<h2>Books</h2>
+<table>
+    <thead><tr><th>ID</th><th>Title</th><th>Author</th><th>ISBN</th><th>Available</th><th>Action</th></tr></thead>
+    <tbody>
+    <tr th:each="b : ${books}">
+        <td th:text="${b.id}">1</td>
+        <td><a th:href="@{'/books/' + ${b.id}}" th:text="${b.title}">Title</a></td>
+        <td th:text="${b.author}">Author</td>
+        <td th:text="${b.isbn}">ISBN</td>
+        <td th:text="${b.available}">true</td>
+        <td>
+            <form th:action="@{'/books/' + ${b.id} + '/reserve'}" method="post">
+                <button type="submit">Reserve</button>
+            </form>
+        </td>
+    </tr>
+    </tbody>
+</table>
+<th:block th:replace="fragments/footer :: footer"></th:block>

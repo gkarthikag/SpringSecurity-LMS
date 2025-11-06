@@ -1,0 +1,6 @@
+<th:block th:replace="fragments/header :: header"></th:block>
+<h2>Users (mock)</h2>
+<ul>
+    <li th:each="u : ${users}" th:text="${u}">user</li>
+</ul>
+<th:block th:replace="fragments/footer :: footer"></th:block>

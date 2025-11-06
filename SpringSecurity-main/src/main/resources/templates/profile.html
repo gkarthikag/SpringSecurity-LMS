@@ -1,0 +1,5 @@
+<th:block th:replace="fragments/header :: header"></th:block>
+<h2>My Profile</h2>
+<p><strong>Username:</strong> <span th:text="${username}">user</span></p>
+<p><strong>Roles:</strong> <span th:text="${roles}">[ROLE_STUDENT]</span></p>
+<th:block th:replace="fragments/footer :: footer"></th:block>

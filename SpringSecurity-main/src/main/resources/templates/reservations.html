@@ -1,0 +1,14 @@
+<th:block th:replace="fragments/header :: header"></th:block>
+<h2>Reservations</h2>
+<table>
+    <thead><tr><th>ID</th><th>Book ID</th><th>User</th><th>Status</th></tr></thead>
+    <tbody>
+    <tr th:each="r : ${reservations}">
+        <td th:text="${r.id}">1</td>
+        <td th:text="${r.bookId}">100</td>
+        <td th:text="${r.username}">student</td>
+        <td th:text="${r.status}">PENDING</td>
+    </tr>
+    </tbody>
+</table>
+<th:block th:replace="fragments/footer :: footer"></th:block>
